@@ -1,0 +1,16 @@
+body{
+    background-color:brown;
+}
+nav{background-color: rgb(112, 53, 53);
+    font-size: 40px;
+    font-size:normal;
+}
+img
+{border-radius: calc(50%);
+    border-style:dotted;
+    border-color: rgb(68, 47, 88);
+}
+h1{background-color: aquamarine;
+}
+h2{background-color: chartreuse;
+}
